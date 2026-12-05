@@ -1,0 +1,100 @@
+/* Tarjetas de contacto · HypercubedLabs
+   Paleta y tipografía tomadas de src/style.css de la web */
+:root{
+  --blue-deep:#1a2e42; --blue-mid:#2e5778; --blue:#4a7fa5; --blue-light:#6fa8cc; --blue-pale:#d4e8f5;
+  --bark:#20160f; --clay:#8a5c3a; --sand:#c4a882; --linen:#f2ebe0; --cream:#faf7f2;
+  --teal:#2ea995; --teal-light:#4dd4bc;
+  --muted:#7a6e64;
+  --acento:var(--teal);            /* se puede cambiar por tarjeta desde la plantilla */
+  --acento-claro:var(--teal-light);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{min-height:100%}
+body{
+  font-family:'DM Sans',system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  font-weight:300; background:var(--cream); color:var(--bark);
+  -webkit-font-smoothing:antialiased;
+  padding:env(safe-area-inset-top) 16px env(safe-area-inset-bottom);
+  background-image:
+    linear-gradient(rgba(74,127,165,.06) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(74,127,165,.06) 1px,transparent 1px);
+  background-size:44px 44px;
+}
+.oculto{display:none!important}
+
+/* ---------- Tarjeta ---------- */
+.tarjeta{
+  max-width:420px;margin:22px auto 14px;background:var(--cream);
+  border:1px solid rgba(74,127,165,.18);border-radius:6px;overflow:hidden;
+  box-shadow:0 14px 34px rgba(44,31,20,.12);
+}
+.cabecera{
+  position:relative;overflow:hidden;text-align:center;
+  background:var(--blue-deep);color:var(--linen);padding:34px 22px 26px;
+}
+.cabecera::before{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:
+    linear-gradient(rgba(74,127,165,.10) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(74,127,165,.10) 1px,transparent 1px);
+  background-size:30px 30px;
+}
+.cabecera::after{
+  content:"";position:absolute;width:280px;height:280px;border-radius:50%;
+  left:50%;top:38%;transform:translate(-50%,-50%);pointer-events:none;
+  background:radial-gradient(circle,color-mix(in srgb,var(--acento) 26%,transparent) 0%,transparent 70%);
+}
+.cabecera > *{position:relative;z-index:1}
+.avatar{
+  width:98px;height:98px;border-radius:50%;margin:0 auto 16px;
+  background:rgba(255,255,255,.05);border:1.5px solid var(--acento);
+  box-shadow:0 0 0 6px color-mix(in srgb,var(--acento) 14%,transparent);
+  display:flex;align-items:center;justify-content:center;overflow:hidden;
+  font-family:'Fraunces',Georgia,serif;font-style:italic;font-size:34px;font-weight:700;color:var(--acento-claro);
+}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.nombre{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:700;line-height:1.1;letter-spacing:-.01em;color:var(--linen)}
+.cargo{font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;font-size:17px;color:var(--acento-claro);margin-top:6px}
+.org{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);margin-top:10px;white-space:pre-line;line-height:1.6}
+
+.datos{list-style:none;padding:4px 0}
+.datos li a,.datos li div{
+  display:flex;align-items:center;gap:14px;padding:14px 22px;
+  color:var(--bark);text-decoration:none;border-bottom:1px solid rgba(74,127,165,.12);
+}
+.datos li:last-child a,.datos li:last-child div{border-bottom:none}
+.datos li a:active{background:var(--linen)}
+.ico{
+  flex:0 0 38px;height:38px;border-radius:50%;color:var(--acento);
+  border:1px solid color-mix(in srgb,var(--acento) 40%,transparent);
+  background:color-mix(in srgb,var(--acento) 8%,transparent);
+  display:flex;align-items:center;justify-content:center;
+}
+.ico svg{width:17px;height:17px}
+.txt{min-width:0}
+.etq{display:block;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.val{display:block;font-size:15px;font-weight:400;word-break:break-word;margin-top:2px}
+
+.botones{padding:18px 22px 24px;display:grid;gap:11px;background:var(--linen);border-top:1px solid rgba(74,127,165,.12)}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;width:100%;
+  padding:15px;border-radius:2px;font-family:inherit;font-size:13px;font-weight:500;
+  letter-spacing:.12em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+  -webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,transform .1s;
+}
+.btn svg{width:18px;height:18px}
+.btn-principal{background:var(--acento);color:var(--bark);border:1px solid var(--acento)}
+.btn-principal:active{background:var(--acento-claro)}
+.btn-secundario{background:transparent;color:var(--blue-deep);border:1.5px solid rgba(26,46,66,.35)}
+.btn-secundario:active{border-color:var(--acento);color:var(--acento)}
+.btn:active{transform:scale(.98)}
+
+.pie{text-align:center;font-size:11px;letter-spacing:.06em;color:var(--muted);margin:6px 0 26px}
+.pie a{color:inherit;text-decoration:none}
+.pie .marca{font-family:'Fraunces',Georgia,serif;font-weight:700;color:var(--blue-deep);letter-spacing:0}
+.pie .marca em{font-style:italic;color:var(--teal)}
+
+/* ---------- Avisos ---------- */
+.aviso{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px;color:var(--muted)}
+.aviso svg{width:54px;height:54px;color:var(--teal);margin-bottom:18px}
+.aviso h1{font-family:'Fraunces',Georgia,serif;font-size:26px;font-weight:700;color:var(--blue-deep);margin-bottom:8px}
