@@ -1,0 +1,363 @@
+/* Old sections not on the page right now. Not linked: add a <link> in index.html if you bring one back. */
+
+/* ── SERVICES ── */
+#services {
+  padding: 6rem 3rem;
+  background: var(--cream);
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto auto;
+  gap: 1.5px;
+  background: rgba(74, 127, 165, 0.1);
+}
+
+.service-card {
+  background: var(--cream);
+  padding: 2.2rem;
+  transition: background 0.22s;
+  position: relative;
+  overflow: hidden;
+}
+
+.service-card.wide {
+  grid-column: span 2;
+}
+
+.service-card:hover {
+  background: var(--linen);
+}
+
+.service-card::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--teal);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover::after {
+  transform: scaleX(1);
+}
+
+.service-num {
+  font-family: 'Fraunces', serif;
+  font-size: 0.75rem;
+  font-style: italic;
+  color: var(--sand);
+  margin-bottom: 1rem;
+}
+
+.service-icon {
+  font-size: 1.6rem;
+  margin-bottom: 0.9rem;
+  display: block;
+}
+
+.service-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--blue-deep);
+  margin-bottom: 0.5rem;
+  letter-spacing: -0.01em;
+}
+
+.service-desc {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.75;
+}
+
+.service-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+
+.service-card:hover .tag {
+  background: var(--teal-dim);
+  border-color: var(--teal);
+  color: var(--teal);
+}
+
+
+.service-card:hover .tag.warm {
+  background: rgba(138, 92, 58, 0.08);
+  border-color: var(--clay);
+  color: var(--clay);
+}
+
+/* ── CLIENTS ── */
+#clients {
+  background: var(--blue-deep);
+  padding: 6rem 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+#clients::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(74, 127, 165, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(74, 127, 165, 0.06) 1px, transparent 1px);
+  background-size: 44px 44px;
+  pointer-events: none;
+}
+
+.clients-inner {
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+#clients .section-eyebrow         { color: var(--teal-light); }
+#clients .section-eyebrow::before { background: var(--teal-light); }
+#clients .section-title            { color: var(--linen); }
+#clients .section-title em         { color: var(--teal-light); }
+
+.clients-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1px;
+  background: rgba(111, 168, 204, 0.1);
+  margin-top: 3.5rem;
+}
+
+.client-card {
+  background: rgba(26, 46, 66, 0.6);
+  padding: 2.2rem 1.8rem;
+  transition: background 0.22s;
+  border: 1px solid rgba(111, 168, 204, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.client-card:hover {
+  background: rgba(42, 184, 160, 0.07);
+}
+
+.client-card::before {
+  content: attr(data-num);
+  position: absolute;
+  bottom: -0.5rem;
+  right: 1rem;
+  font-family: 'Fraunces', serif;
+  font-size: 5rem;
+  font-weight: 900;
+  font-style: italic;
+  color: rgba(111, 168, 204, 0.06);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.client-emoji {
+  font-size: 1.8rem;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.client-name {
+  font-family: 'Fraunces', serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--blue-pale);
+  margin-bottom: 0.4rem;
+}
+
+.client-desc {
+  font-size: 0.78rem;
+  color: rgba(212, 232, 245, 0.5);
+  line-height: 1.65;
+}
+
+.client-services {
+  margin-top: 0.8rem;
+  font-size: 0.65rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+/* ── ABOUT ── */
+#about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid rgba(74, 127, 165, 0.12);
+}
+
+.about-left {
+  background: var(--linen);
+  padding: 6rem 3.5rem;
+  border-right: 1px solid rgba(74, 127, 165, 0.12);
+}
+
+.about-right {
+  background: var(--cream);
+  padding: 6rem 3.5rem;
+}
+
+.about-logo {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  margin-bottom: 1.5rem;
+  opacity: 0.8;
+}
+
+.about-left .section-title {
+  margin-bottom: 1.5rem;
+}
+
+.about-p {
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.9;
+  margin-bottom: 0.9rem;
+}
+
+.about-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.stat-card {
+  background: var(--cream);
+  border: 1px solid rgba(74, 127, 165, 0.12);
+  border-radius: 4px;
+  padding: 1.4rem;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.about-right .stat-card {
+  background: var(--linen);
+}
+
+.stat-card:hover {
+  border-color: var(--teal);
+  background: var(--teal-dim);
+}
+
+.stat-num {
+  font-family: 'Fraunces', serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--blue-mid);
+  line-height: 1;
+}
+
+.stat-num em {
+  font-style: italic;
+  color: var(--teal);
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-top: 0.3rem;
+  line-height: 1.4;
+}
+
+/* ── CAROUSEL ── */
+.carousel-track-wrap {
+  overflow: hidden;
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 0;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.45s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: transform;
+  align-items: flex-start;
+}
+
+.carousel-slide {
+  flex-shrink: 0;
+  overflow: hidden;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.carousel-caption {
+  padding: 2rem;
+  color: var(--muted);
+  letter-spacing: 0.06em;
+  font-style: italic;
+  font-family: 'Fraunces', serif;
+  background: var(--cream);
+  text-align: left;
+  position: relative;
+  width: 100%;
+}
+
+.carousel-btn {
+  background: var(--blue-deep);
+  color: var(--teal-light);
+  border: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s, transform 0.15s;
+  flex-shrink: 0;
+}
+
+.carousel-btn:hover {
+  background: var(--teal);
+  color: var(--bark);
+  transform: scale(1.08);
+}
+
+.carousel-dots {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.carousel-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--sand);
+  border: none;
+  transition: background 0.2s, transform 0.2s;
+  padding: 0;
+}
+
+.carousel-dot.active {
+  background: var(--teal);
+  transform: scale(1.4);
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  display: block;
+  flex-shrink: 0;
+}

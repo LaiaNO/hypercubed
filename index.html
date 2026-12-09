@@ -13,7 +13,12 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-BmbxuPwQa2lc/FVzBcNJ7UAyJxM6wuqIj61tLrc4wSX0szH/Ev+nYRRuWlolflfl" crossorigin="anonymous" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/card.css" />
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
 
   </head>
   
@@ -36,6 +41,7 @@
         <li><a href="#services">Services</a></li>
         <li><a href="#clients">Who we help</a></li>
         <li><a href="#about">About</a></li>
+        <li><a href="#card">Contact card</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
     </div>
@@ -68,7 +74,7 @@
               <span class="pill-dot dot-blue"></span>
               🌐 &nbsp;Websites
             </a>
-            <a class="hero-pill" href="#gallery" data-slide="2">
+            <a class="hero-pill" href="#card" data-slide="2">
               <span class="pill-dot dot-sand"></span>
               🎨 &nbsp;Branding &amp; visual identity
             </a>
@@ -107,8 +113,71 @@
         <span class="marquee-item">Chess Pieces <span class="marquee-dot"></span></span>
       </div>
     </div>
-    
-    <!-- CONTACT -->
+
+    <!-- DIGITAL CONTACT CARD -->
+    <section id="card">
+      <div class="card-inner">
+
+        <!-- LEFT — pitch -->
+        <div class="card-text">
+          <div class="section-eyebrow">New · Digital contact card</div>
+          <h2 class="section-title">
+            One tap.<br>
+            <em>Your contact, saved.</em>
+          </h2>
+          <p class="card-sub">
+            A personal contact behind a QR code or an NFC tag. No app, no paper, no subscription.
+          </p>
+
+          <div class="card-pillars">
+            <div class="pillar">
+              <i class="fa-solid fa-lock"></i>
+              <div class="pillar-name">Secure</div>
+              <div class="pillar-desc">Your details are encrypted. Only your QR or NFC link can open them.</div>
+            </div>
+            <div class="pillar">
+              <i class="fa-solid fa-receipt"></i>
+              <div class="pillar-name">One-time payment</div>
+              <div class="pillar-desc">Pay once and it's yours. No monthly fees, no subscriptions.</div>
+            </div>
+            <div class="pillar">
+              <i class="fa-solid fa-leaf"></i>
+              <div class="pillar-name">Eco-friendly</div>
+              <div class="pillar-desc">One card that lasts.</div>
+            </div>
+            <div class="pillar">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+              <div class="pillar-name">Innovative</div>
+              <div class="pillar-desc">Tap with NFC or scan the QR. Nothing to install.</div>
+            </div>
+          </div>
+
+          <div class="card-uses">
+            <span class="tag">Business cards</span>
+            <span class="tag">Shop counter</span>
+            <span class="tag">Events &amp; fairs</span>
+            <span class="tag warm">3D-printed NFC stand</span>
+          </div>
+
+          <div class="card-actions">
+            <a href="mailto:laianavarro@hypercubedlabs.com?subject=Digital%20contact%20card" class="btn-teal">I want mine</a>
+            <a href="https://hypercubedlabs.com/tarjetas/ejemplohypercubedlabs/#k=4CFZf-dtVebNj1sjFu_bjw" target="_blank" rel="noopener" class="btn-outline">See the example</a>
+          </div>
+        </div>
+
+        <!-- RIGHT — live example -->
+        <div class="card-demo">
+          <div class="card-demo-grid"></div>
+          <div class="qr-frame">
+            <div class="qr-label">Try it</div>
+            <img src="resources/images/tarjetas/qr-ejemplo.svg" alt="QR code of the HypercubedLabs example contact card" class="qr-img" />
+            <div class="qr-foot">Hyper<em>cubed</em>Labs · example card</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
     <!-- CONTACT -->
     <section id="contact">
       <div class="contact-inner">
@@ -117,7 +186,7 @@
           Tell us your<br>
           <em>idea.</em>
         </h2>
-        <p class="contact-sub">Big or small, unusual or simple, we'd love to hear what you have in mind and see if we can bring it to life.</p>
+        <p class="contact-sub">Big or small, unusual or simple, we'd love to hear what you have in mind.</p>
         <div class="contact-actions">
           <a href="mailto:laianavarro@hypercubedlabs.com" class="btn-teal">✉ Send an email</a>
         </div>
@@ -140,6 +209,7 @@
         </svg>
       </div>
     </section>
+
     <!-- FOOTER -->
     <footer>
       <div class="footer-logo-text">Hyper<em>cubed</em>Labs</div>
