@@ -1,0 +1,28 @@
+/* ── FOOTER ── */
+footer {
+  background: var(--blue-deep);
+  border-top: 1px solid rgba(42, 184, 160, 0.15);
+  padding: 1.8rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-logo-text {
+  font-family: 'Fraunces', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--blue-pale);
+}
+
+.footer-logo-text em {
+  font-style: italic;
+  color: var(--teal);
+}
+
+.footer-copy {
+  font-size: 0.72rem;
+  color: rgba(212, 232, 245, 0.2);
+}

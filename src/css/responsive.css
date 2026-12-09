@@ -1,0 +1,95 @@
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  #hero {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .hero-right {
+    padding: 3rem;
+    min-height: 360px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card.wide {
+    grid-column: span 1;
+  }
+
+  .clients-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  #about {
+    grid-template-columns: 1fr;
+  }
+
+  .about-left {
+    border-right: none;
+    border-bottom: 1px solid rgba(74, 127, 165, 0.12);
+  }
+}
+
+@media (max-width: 768px) {
+  nav {
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .hero-left {
+    padding: 6rem 1.5rem 3rem;
+  }
+
+  .hero-right {
+    display: none;
+  }
+
+  #services {
+    padding: 4.5rem 1.5rem;
+  }
+
+  #clients {
+    padding: 4.5rem 1.5rem;
+  }
+
+  .clients-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-left,
+  .about-right {
+    padding: 4rem 1.5rem;
+  }
+
+  #contact {
+    padding: 5rem 1.5rem;
+  }
+
+  footer {
+    padding: 1.5rem;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  *,
+  *::before,
+  *::after {
+    cursor: auto !important;
+  }
+
+  a,
+  button,
+  [role="button"] {
+    cursor: pointer !important;
+  }
+
+  .cursor,
+  .cursor-ring {
+    display: none;
+  }
+}

@@ -4,7 +4,9 @@
   "description": "StartUp",
   "main": "index.js",
   "scripts": {
-    "deploy": "gh-pages -d src"
+    "build": "node build.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "repository": {
     "type": "git",

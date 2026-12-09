@@ -1,0 +1,83 @@
+/* ── CONTACT ── */
+#contact {
+  background: var(--blue-deep);
+  padding: 7rem 3rem;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+#contact::before {
+  content: '';
+  position: absolute;
+  width: 600px;
+  height: 400px;
+  background: radial-gradient(ellipse, rgba(42, 184, 160, 0.12) 0%, transparent 70%);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.contact-inner {
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+#contact .section-eyebrow {
+  justify-content: center;
+  color: var(--teal-light);
+}
+
+#contact .section-eyebrow::before {
+  background: var(--teal-light);
+}
+
+.contact-title {
+  font-family: 'Fraunces', serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--linen);
+  margin: 0.8rem 0 1.4rem;
+}
+
+.contact-title em {
+  font-style: italic;
+  font-weight: 300;
+  color: var(--teal-light);
+  display: block;
+}
+
+.contact-sub {
+  font-size: 0.9rem;
+  color: var(--sand);
+  line-height: 1.85;
+  max-width: 400px;
+  margin: 0 auto 2.8rem;
+}
+
+.contact-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.contact-cube {
+  position: absolute;
+  right: 5%;
+  bottom: 10%;
+  width: 220px;
+  height: 220px;
+  opacity: 0.25;
+  animation: spinCube 28s linear infinite;
+}
+
+.contact-cube svg {
+  width: 100%;
+  height: 100%;
+}
