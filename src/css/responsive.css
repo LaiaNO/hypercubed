@@ -41,6 +41,10 @@
     display: none;
   }
 
+  .nav-hamburger {
+    display: flex;
+  }
+
   .hero-left {
     padding: 6rem 1.5rem 3rem;
   }
