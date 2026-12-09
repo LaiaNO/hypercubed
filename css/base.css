@@ -161,7 +161,8 @@ nav {
 .nav-hamburger {
   background: none;
   border: none;
-  display: flex;
+  display: none; /* only shown on mobile (responsive.css) */
+  cursor: pointer;
   flex-direction: column;
   gap: 5px;
   padding: 4px;

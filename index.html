@@ -27,20 +27,26 @@
     <div class="cursor" id="cursor"></div>
     <div class="cursor-ring" id="cursorRing"></div>
 
-    <!-- NAV DONE-->
+    <!-- NAV -->
     <nav>
       <a class="nav-logo" href="#">
         <img src="resources/images/logo/LogoHypercubed.png" alt="HypercubedLabs" />
         <span class="nav-logo-text">Hyper<em>cubed</em>Labs</span>
       </a>
+
+      <ul class="nav-links">
+        <li><a href="#card">Contact card</a></li>
+        <li><a class="nav-cta" href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="navHamburger" aria-label="Open menu" aria-controls="navMobile">
+        <span></span><span></span><span></span>
+      </button>
     </nav>
 
     <!-- Mobile dropdown -->
     <div class="nav-mobile" id="navMobile">
       <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#clients">Who we help</a></li>
-        <li><a href="#about">About</a></li>
         <li><a href="#card">Contact card</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -125,9 +131,6 @@
             One tap.<br>
             <em>Your contact, saved.</em>
           </h2>
-          <p class="card-sub">
-            A personal contact behind a QR code or an NFC tag. No app, no paper, no subscription.
-          </p>
 
           <div class="card-pillars">
             <div class="pillar">
@@ -173,6 +176,9 @@
             <img src="resources/images/tarjetas/qr-ejemplo.svg" alt="QR code of the HypercubedLabs example contact card" class="qr-img" />
             <div class="qr-foot">Hyper<em>cubed</em>Labs · example card</div>
           </div>
+          <div> <p class="contact-sub">
+            A personal contact behind a QR or an NFC tag. No app, no paper, no subscription.
+          </p></div>
         </div>
 
       </div>
